@@ -1,1 +1,1 @@
-* [[Link Text|nameofwikipage]]
+* [[How it works|how-it-works]]
