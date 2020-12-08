@@ -1,5 +1,3 @@
-# Kaminari_Numbers
-
 **Please, read carefully the following document.**
 
 ## Overview
