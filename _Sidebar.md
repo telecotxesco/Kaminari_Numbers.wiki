@@ -4,3 +4,4 @@
   * [[Previous preparations|Previous-preparations]]
   * [[Initializing KAMINARI NUMBERS on the model|Initializing-KAMINARI-NUMBERS-on-the-model]]
   * [[Generating the numbers|IGenerating-the-numbers]]
+* [[Functions|Functions]]
