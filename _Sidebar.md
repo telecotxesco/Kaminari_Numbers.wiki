@@ -6,3 +6,6 @@
   * [[Generating the numbers|IGenerating-the-numbers]]
 * [[Functions|Functions]]
   * [[buildlistofnumbers()|Functions#buildlistofnumbers]]
+  * [[generaterandomcharacters()|Functions#generaterandomcharacters]]
+  * [[getChildrenColorNumber()|Functions#getChildrenColorNumber]]
+  * [[getChildrenRGBNumber()|Functions#getChildrenRGBNumber]]
