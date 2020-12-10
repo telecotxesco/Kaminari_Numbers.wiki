@@ -109,8 +109,8 @@ function kaminari_numbers.getChildrenColorNumber(
 Parameter | Type | Mandatory | Default value | Definition | Example
 --- | --- | --- | --- | --- | ---
 listOfNumbers| list of strings| Yes | - | A list of the numbers to be displayed. | { "A001", "A002", "A003" }
-color| string |Yes| - |The name of the color. Please refer to the color table|"white" 
-font| string |Yes| - |The name of the font. Please refer to the font table|"Helvetica" 
+color| string |Yes| - |The name of the color. Please refer to the [color table list](https://github.com/telecotxesco/Kaminari_Numbers/wiki/Available-colors)|"white" 
+font| string |Yes| - |The name of the font. Please refer to the [font table](https://github.com/telecotxesco/Kaminari_Numbers/wiki/Available-fonts)|"Helvetica" 
 x,y,z| float |Yes| - | the coordinates X,Y,Z to be placed the **first** character of the number| 2.20, -1.0, 2.05
 rotx,roty,rotz| float |Yes| - | the rotation on axis X,Y,Z in degrees to be applied to the whole number| 180.0, 0.0, 0.0
 
