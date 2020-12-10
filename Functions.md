@@ -98,7 +98,7 @@ myList = {
 
 # Functions to generate the mesh group of numbers
 
-## generateRandomCharacters()
+## getChildrenColorNumber()
 
 ```lua
 function kaminari_numbers.getChildrenColorNumber( listOfNumbers, color, font, size, x, y,  z, rotx, roty, rotz )
@@ -109,8 +109,8 @@ Parameter | Type | Mandatory | Default value | Definition | Example
 listOfNumbers| list of strings| Yes | - | A list of the numbers to be displayed. | { "A001", "A002", "A003" }
 color| string |Yes| - |The name of the color. Please refer to the color table|"white" 
 font| string |Yes| - |The name of the font. Please refer to the font table|"Helvetica" 
-x,y,z| float |Yes| - | the coordinates X,Y,Z to be placed the **first** character of the number
-rotx,roty,rotz| float |Yes| - | the rotation on axis X,Y,Z in degrees to be applied to the whole number
+x,y,z| float |Yes| - | the coordinates X,Y,Z to be placed the **first** character of the number| 2.20, -1.0, 2.05
+rotx,roty,rotz| float |Yes| - | the rotation on axis X,Y,Z in degrees to be applied to the whole number| 180.0, 0.0, 0.0
 
 ### What it does?
 Generates a Children node ready to be placed on a model file under a LOD subtree, with all the identifier numbers on the list.
@@ -126,7 +126,55 @@ When you want to place the identifier numbers over your model.
 ### Example
 
 ```lua
-local myList       = kaminari_numbers.buildListOfNumbers( 1, 5, True, 3, "V-1", "/R" )
-local numberPlates = kaminari_numbers.getChildrenColorNumber( listOfNumbers, color, font, size, x, y,  z, rotx, roty, rotz )
+local myList       = kaminari_numbers.buildListOfNumbers( 1, 5, False, 3, "V-1", "/R" )
+local numberPlates = kaminari_numbers.getChildrenColorNumber( listOfNumbers, "white", "Helvetica", 10.0, 2.20, -1.0, 2.05, 180.0, 0.0, 0.0 )
+
+-- numberPlates object is ready to be placed inside the model's LOD subtree and will cycle through:
+--  "V-1001/R"
+--  "V-1002/R"
+--  "V-1003/R"
+--  "V-1004/R"
+--  "V-1005/R"
+-- and the letters will be Helvetica font, white, size of 10, and placed on x,y,z=(2.20,-1.0,2.05) and rotated 180 over X axis
+```
+
+## getChildrenRGBNumber()
+
+```lua
+function kaminari_numbers.getChildrenRGBNumber( listOfNumbers, r, g, b, font, size, x, y,  z, rotx, roty, rotz )
+```
+
+Parameter | Type | Mandatory | Default value | Definition | Example
+--- | --- | --- | --- | --- | ---
+listOfNumbers| list of strings| Yes | - | A list of the numbers to be displayed. | { "A001", "A002", "A003" }
+rgb| string |Yes| - |The RGB component of the color, from 0 to 255| 20, 200, 200 for turquoise
+font| string |Yes| - |The name of the font. Please refer to the font table|"Helvetica" 
+x,y,z| float |Yes| - | the coordinates X,Y,Z to be placed the **first** character of the number| 2.20, -1.0, 2.05
+rotx,roty,rotz| float |Yes| - | the rotation on axis X,Y,Z in degrees to be applied to the whole number| 180.0, 0.0, 0.0
+
+### What it does?
+Generates a Children node ready to be placed on a model file under a LOD subtree, with all the identifier numbers on the list.
+
+Alternatively you can:
+* Change the color of the whole text by defining the RGB component
+* Change the font of the whole text
+* Rotate the label to fit over the surface
+
+### When to use it?
+When you want to place the identifier numbers over your model.
+
+### Example
+
+```lua
+local myList       = kaminari_numbers.buildListOfNumbers( 1, 5, False, 3, "V-1", "/R" )
+local numberPlates = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetica", 10.0, 2.20, -1.0, 2.05, 180.0, 0.0, 0.0 )
+
+-- numberPlates object is ready to be placed inside the model's LOD subtree and will cycle through:
+--  "V-1001/R"
+--  "V-1002/R"
+--  "V-1003/R"
+--  "V-1004/R"
+--  "V-1005/R"
+-- and the letters will be Helvetica font, color RGB=(20,200,200) turquoise, size of 10, and placed on x,y,z=(2.20,-1.0,2.05) and rotated 180 over X axis
 ```
 
