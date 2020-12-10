@@ -23,3 +23,5 @@ When defining a color by it's name through `getChildrenColorNumber()` function, 
 "orange" 	
 "darkorange" 
 ```
+
+If the color you are searching for is not on the list, or the one of the list is not as you seek, consider using `getChildrenRGBNumber()` function instead.
