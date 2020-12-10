@@ -1,5 +1,5 @@
 When defining a color by it's name through `getChildrenColorNumber()` function, these are the available self descripting colors:
-'''
+```
 "white" 		
 "black" 		
 "gray" 		
@@ -22,4 +22,4 @@ When defining a color by it's name through `getChildrenColorNumber()` function, 
 "lightyellow"
 "orange" 	
 "darkorange" 
-'''
+```
