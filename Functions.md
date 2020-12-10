@@ -145,9 +145,8 @@ local numberPlates = kaminari_numbers.getChildrenColorNumber( listOfNumbers, "wh
 
 ```lua
 function kaminari_numbers.getChildrenRGBNumber( 
-                                listOfNumbers, r, g, b, 
-                                font, size, x, y, z, 
-                                rotx, roty, rotz )
+                                listOfNumbers, r, g, b, font, size,
+                                x, y, z, rotx, roty, rotz )
 ```
 
 Parameter | Type | Mandatory | Default value | Definition | Example
