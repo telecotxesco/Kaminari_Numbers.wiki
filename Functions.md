@@ -101,7 +101,9 @@ myList = {
 ## getChildrenColorNumber()
 
 ```lua
-function kaminari_numbers.getChildrenColorNumber( listOfNumbers, color, font, size, x, y,  z, rotx, roty, rotz )
+function kaminari_numbers.getChildrenColorNumber( 
+                                listOfNumbers, color, font, size, 
+                                x, y, z, rotx, roty, rotz )
 ```
 
 Parameter | Type | Mandatory | Default value | Definition | Example
@@ -135,13 +137,17 @@ local numberPlates = kaminari_numbers.getChildrenColorNumber( listOfNumbers, "wh
 --  "V-1003/R"
 --  "V-1004/R"
 --  "V-1005/R"
--- and the letters will be Helvetica font, white, size of 10, and placed on x,y,z=(2.20,-1.0,2.05) and rotated 180 over X axis
+-- and the letters will be Helvetica font, white, size of 10, and placed 
+-- on x,y,z=(2.20,-1.0,2.05) and rotated 180 over X axis
 ```
 
 ## getChildrenRGBNumber()
 
 ```lua
-function kaminari_numbers.getChildrenRGBNumber( listOfNumbers, r, g, b, font, size, x, y,  z, rotx, roty, rotz )
+function kaminari_numbers.getChildrenRGBNumber( 
+                                listOfNumbers, r, g, b, 
+                                font, size, x, y, z, 
+                                rotx, roty, rotz )
 ```
 
 Parameter | Type | Mandatory | Default value | Definition | Example
@@ -175,6 +181,7 @@ local numberPlates = kaminari_numbers.getChildrenColorNumber( myList, "white", "
 --  "V-1003/R"
 --  "V-1004/R"
 --  "V-1005/R"
--- and the letters will be Helvetica font, color RGB=(20,200,200) turquoise, size of 10, and placed on x,y,z=(2.20,-1.0,2.05) and rotated 180 over X axis
+-- and the letters will be Helvetica font, color RGB=(20,200,200) turquoise, size of 10, and placed 
+-- on x,y,z=(2.20,-1.0,2.05) and rotated 180 over X axis
 ```
 
