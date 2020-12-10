@@ -13,12 +13,12 @@ function kaminari_numbers.buildListOfNumbers( startNumber, endNumber, randomized
 
 Parameter | Type | Mandatory | Default value | Definition | Example
 --- | --- | --- | --- | --- | ---
-startNumber | integer |Yes | - | The starting number | 5
-endNumber|integer|Yes||The last number|29
-randomized|boolean|Opt.||true: randomize list - false: ordered list|True
-appendZeroes|integer|Opt.||number of zeroes to append. "0" for none like "1".|4 will print like "0043"
-prefix|string|Opt.||Any string to be added before the automatic generated number. If don't want to use, specify ""|"252-" will generate a list of "252-XXX"
-suffix|string|Opt.||Any string to be added after the automatic generated number. If don't want to use, specify "".|"/23" will generate a list of "XXX/23")
+startNumber | integer | Yes | - | The starting number | 5
+endNumber|integer|Yes| - |The last number|29
+randomized|boolean|Yes| - |true: randomize list - false: ordered list|True
+appendZeroes|integer|Yes| - |number of zeroes to append. "0" for none like "1".|4 will print like "0043"
+prefix|string|Opt.|Empty String|Any string to be added before the automatic generated number. If don't want to use, specify ""|"252-" will generate a list of "252-XXX"
+suffix|string|Opt.|Empty String|Any string to be added after the automatic generated number. If don't want to use, specify "".|"/23" will generate a list of "XXX/23")
 
 ### What it does?
 Generate a list of consecutive numbers, where you specify a **starting** number and an **ending** one.
@@ -47,4 +47,53 @@ myList = {
 }
 
 ```
+
+## generateRandomCharacters()
+
+```lua
+function kaminari_numbers.generateRandomCharacters( listValidCharacters, numberOfResults, prefix, suffix )
+```
+
+Parameter | Type | Mandatory | Default value | Definition | Example
+--- | --- | --- | --- | --- | ---
+listValidCharacters| list of strings| Yes | - | A list of characters allowed. Each index is a fixed position. | { "ABC", "01234", "01234" }
+numberOfResults|integer|Yes| - |The number of results to obtain|10
+prefix|string|Opt.|Empty String|Any string to be added before the automatic generated number. If don't want to use, specify ""|"252-" will generate a list of "252-XXX"
+suffix|string|Opt.|Empty String|Any string to be added after the automatic generated number. If don't want to use, specify "".|"/23" will generate a list of "XXX/23")
+
+### What it does?
+Generate a list of n items, where each position contains a **randomized** character defined by the provided list.
+
+Alternatively you can:
+* Append a **static** text
+* Suffix a **static** text
+
+### When to use it?
+When you want to generate a bunch of identifier numbers like licensing plates but with a pattern you want to follow, and you don't care about if some number are not an existing identifier number on real life.
+
+### Example
+
+```lua
+local myDictionary = {
+  "AB",
+  "-",
+  "012",
+  "0123456789",
+  "0123456789",
+  "RUT",
+}
+
+local myList = kaminari_numbers.generateRandomCharacters( myDictionary, 5, "DB 9", "" )
+
+--- Example Output:
+myList = {
+  "DB 9A-035R",
+  "DB 9B-292T",
+  "DB 9A-109R",
+  "DB 9A-010U",
+  "DB 9B-077U",
+}
+
+```
+
 
