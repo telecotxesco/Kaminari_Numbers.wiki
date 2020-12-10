@@ -9,3 +9,6 @@
   * [[generaterandomcharacters()|Functions#generaterandomcharacters]]
   * [[getChildrenColorNumber()|Functions#getChildrenColorNumber]]
   * [[getChildrenRGBNumber()|Functions#getChildrenRGBNumber]]
+* Tables
+  * [[Colors|Available-colors]]
+  * [[Fonts|Available-fonts]]
