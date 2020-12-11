@@ -35,7 +35,7 @@ When you want to generate a bunch of identifier numbers like licensing plates, a
 ### Example
 
 ```lua
-local myList = kaminari_numbers.buildListOfNumbers( 1, 5, True, 3, "V-1", "/R" )
+local myList = kaminari_numbers.buildListOfNumbers( 1, 5, true, 3, "V-1", "/R" )
 
 --- Example Output:
 myList = {
@@ -128,7 +128,7 @@ When you want to place the identifier numbers over your model.
 ### Example
 
 ```lua
-local myList       = kaminari_numbers.buildListOfNumbers( 1, 5, False, 3, "V-1", "/R" )
+local myList       = kaminari_numbers.buildListOfNumbers( 1, 5, false, 3, "V-1", "/R" )
 local numberPlates = kaminari_numbers.getChildrenColorNumber( listOfNumbers, "white", "Helvetica", 10.0, 2.20, -1.0, 2.05, 180.0, 0.0, 0.0 )
 
 -- numberPlates object is ready to be placed inside the model's LOD subtree and will cycle through:
@@ -171,7 +171,7 @@ When you want to place the identifier numbers over your model.
 ### Example
 
 ```lua
-local myList       = kaminari_numbers.buildListOfNumbers( 1, 5, False, 3, "V-1", "/R" )
+local myList       = kaminari_numbers.buildListOfNumbers( 1, 5, false, 3, "V-1", "/R" )
 local numberPlates = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetica", 10.0, 2.20, -1.0, 2.05, 180.0, 0.0, 0.0 )
 
 -- numberPlates object is ready to be placed inside the model's LOD subtree and will cycle through:
