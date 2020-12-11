@@ -3,7 +3,10 @@ First, as it is expected modders work under *staging_area* folder, you need to f
 * scripts: this is where the kaminari_numbers.lua script is located.
 * textures: there are the tipographies available.
 
-**IMPORTANT:** Keep in mind later these files will be need to be deleted prior publishing them on workshop. They are easily identified under "kaminari_numbers" subfolders on each category.
+# :warning: **IMPORTANT:** :warning:
+Keep in mind later **these files will be need to be deleted** prior publishing them on workshop. They are easily identified under "kaminari_numbers" subfolders on each category.
+
+If you don't delete these files, then any update of **KAMINARI NUBMERS** will take no effect on your model and any bug fixed or script improve will not be available on your model 
 
 # :warning: **IMPORTANT** :warning:
 ### ¡WHEN USING ModelEditor, DO NOT SAVE THE MODEL!
