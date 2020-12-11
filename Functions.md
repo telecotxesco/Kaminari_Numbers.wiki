@@ -15,7 +15,7 @@ Parameter | Type | Mandatory | Default value | Definition | Example
 --- | --- | --- | --- | --- | ---
 startNumber | integer | Yes | - | The starting number | 5
 endNumber|integer|Yes| - |The last number|29
-randomized|boolean|Yes| - |true: randomize list - false: ordered list|True
+randomized|boolean|Yes| - |true: randomize list - false: ordered list|true (case sensitive)
 appendZeroes|integer|Yes| - |number of zeroes to append. "0" for none like "1".|4 will print like "0043"
 prefix|string|Opt.|Empty String|Any string to be added before the automatic generated number. If don't want to use, specify ""|"252-" will generate a list of "252-XXX"
 suffix|string|Opt.|Empty String|Any string to be added after the automatic generated number. If don't want to use, specify "".|"/23" will generate a list of "XXX/23")
