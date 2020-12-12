@@ -148,7 +148,9 @@ On `getChildrenColorNumber()` or `getChildrenRGBNumber()` you need to place the 
 ## Inclination
 The RotX, RotY and RotZ allows you to specify not only rotation but inclination of the number (i.e. inclined surface)
 
-## Sharp surface
+## Sharp (angular) surface
 On surfaces where are not totally flat, but like a triangle (i.e. the front of a locomotive), you may need to split the plates in two, the first on one side, and the second on the other side.
+
+
 
 
