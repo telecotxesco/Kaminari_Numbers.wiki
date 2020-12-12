@@ -110,5 +110,34 @@ Note we only changed how `myList` is defined, but also defined a dictionary for 
 Please refer to [[generaterandomcharacters()|Functions#generaterandomcharacters]] definition on how to use this function.
 
 ## Advanced techniques
-As far as we are programatically defining the list of numbers, we can do other pre and post processing. For example, if we have identification numbers like: 252-001, 252-002, 252-003, ... but also want to show somewere only
+As far as we are programatically defining the list of numbers, we can do other pre and post processing. For example, if we have identification numbers like: 252-001, 252-002, 252-003, ... but also want to show somewere only the last digits, like 001, 002, 003, ...
+
+In this case, we can achieve this by:
+1. Generate the short number list
+2. Generate a long number list iterating each number on the first list
+3. Create two groups of children number meshes.
+
+This is an example how to do this:
+```lua
+    -- Generation of the plates: this will create numbers like 001, 002, ... 035.
+    local numberPlates = kaminari_numbers.buildListOfNumbers( 1, 35, true, 3, "", "" )
+
+    -- With this loop, we will create a secondary list derived from the first, in order
+    -- to match the numbers
+    local largeNumberPlates = {}
+    for i, singleNumberPlate in ipairs(numberPlates) do
+        table.insert( largeNumberPlates, "252-" .. singleNumberPlate )
+    end
+
+   -- Generation of the groups of numbers to display
+    -- These two will be a big label with only que number like 1001, 1002, ... 1035
+    local platesLeft  = kaminari_numbers.getChildrenColorNumber( numberPlates      , "white", "Helvetica", 24.0,  3.90,  1.00, 2.05,   0, 0, 0 )
+    local platesRight = kaminari_numbers.getChildrenColorNumber( numberPlates      , "white", "Helvetica", 24.0,  1.90, -1.00, 2.05, 180, 0, 0 )
+        
+    -- These two will generate a larger label, derived from the mail numberPlates list, 
+    -- but on front and rear of the unit
+    local platesFront = kaminari_numbers.getChildrenColorNumber( largeNumberPlates , "white", "Helvetica",  4.0,  6.01, -0.38, 1.45, -90, 0, 0 )
+    local platesBack  = kaminari_numbers.getChildrenColorNumber( largeNumberPlates , "white", "Helvetica",  4.0, -6.31,  0.38, 1.45,  90, 0, 0 )
+```
+
 
