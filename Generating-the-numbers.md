@@ -54,7 +54,7 @@ end
 ## ⚠️ IMPORTANT ⚠️ AVOID GENERATING TOO MUCH DIFFERENT NUMBERS
 ### Each digit adds 2 polygons to the model, and because of each identification number may have numerous digits, and a group of generated identification numbers may have 
 
-** NOTE ** From now we will insert the code after the `-- HERE WE WILL GENERATE THE NUMBERS` line.
+**NOTE** From now we will insert the code after the `-- HERE WE WILL GENERATE THE NUMBERS` line.
 
 ## Defining the numbers manually
 To add a number from a manual list, simply call the following function:
