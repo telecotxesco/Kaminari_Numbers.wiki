@@ -3,7 +3,7 @@ There are multiple ways to generate the numbers:
 * Sequence from starting number to ending number
 * Random secuence from a pattern
 
-Before continue, we should have the model start like:
+Before continue, we should have the model file look like this:
 
 ```lua
 local kaminari_numbers 
@@ -67,6 +67,22 @@ platesRight = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helveti
 
 This will print and cycle throug "V 100-1035" and "V 100-1023". You can add as many you want.
 
+💡 **TIP** the same way we can cycle throug names, like { "MALLARD","ROCKETER","ARROW" } or show random labels like hours or temperatures on a panel. Possibilites are countless.
+
 ## Sequence from starting number to ending number
+In this case we want to create a secuence of numbers starting from a number until a ending one. Because of we would like all the numbers shown on the model be the same, the list of numbers must be created separately from the function `getChildrenColorNumber()`. If not done like this, you will see different numbers on each label.
+
+We can achieve this with the following code:
+
+```lua
+local myList = kaminari_numbers.buildListOfNumbers( 1, 35, true, 3, "1", "" )
+
+platesLeft = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetica", 10.0, 2.20, -1.00, 2.05, 180, 0, 0 ),
+platesRight = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetica", 10.0, 2.20, -1.00, 2.05, 180, 0, 0 ),
+```
+
+Note we only changed how `myList` is defined. The rest is all the same.
+
+Please refer to [buildListOfNumbers()]() definition on how to use this function.
 
 
