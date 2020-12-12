@@ -33,7 +33,7 @@ function data()
         -- LOAD THE MOUDLE
         kaminari_numbers = require "kaminari_numbers"
         
-
+        --[...]
         
     else
         print("Warning: kaminari_numbers is not available/found. Please subscribe it on Steam Workshop, activate and make sure it is loaded before all the rest of mods.")
@@ -45,6 +45,11 @@ return {
         bbMax = { 6.7790122032166, 1.5564205646515, 4.2407073974609, },
         bbMin = { -7.0255718231201, -1.5564205646515, -0.036832869052887, },
     },
+
+    -- Rest of the model data [...]
+
+    }
+end
 ```
 
 ## Simple static number
