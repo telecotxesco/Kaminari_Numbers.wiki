@@ -6,3 +6,5 @@
 * All the animations and materials are dinamically created. First load time may take some time but these files are preserved so next time less time is spent loading the savegame.
 
 With this tricks the user have the sensation that only one number is shown at a time, and because of the continuous loop animation after some time the units starts showing different numbers (even if two units are build at the same time).
+
+![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/252_mercancias.gif)
