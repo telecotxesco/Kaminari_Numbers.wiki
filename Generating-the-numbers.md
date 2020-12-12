@@ -109,5 +109,6 @@ Note we only changed how `myList` is defined, but also defined a dictionary for 
 
 Please refer to [[generaterandomcharacters()|Functions#generaterandomcharacters]] definition on how to use this function.
 
-
+## Advanced techniques
+As far as we are programatically defining the list of numbers, we can do other pre and post processing. For example, if we have identification numbers like: 252-001, 252-002, 252-003, ... but also want to show somewere only
 
