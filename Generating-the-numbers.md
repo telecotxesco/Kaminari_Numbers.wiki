@@ -140,6 +140,15 @@ This is an example how to do this:
     local platesBack  = kaminari_numbers.getChildrenColorNumber( largeNumberPlates , "white", "Helvetica",  4.0, -6.31,  0.38, 1.45,  90, 0, 0 )
 ```
 # Positioning the numbers
+On `getChildrenColorNumber()` or `getChildrenRGBNumber()` you need to place the numbers right in the correct place. That is:
+* Pararel to the surface
+* Almost on the surface, but few centimeters over it.
+* Not too much far away the surface, otherwise the rest of the numbers will not hide
 
+## Inclination
+The RotX, RotY and RotZ allows you to specify not only rotation but inclination of the number (i.e. inclined surface)
+
+## Sharp surface
+On surfaces where are not totally flat, but like a triangle (i.e. the front of a locomotive), you may need to split the plates in two, the first on one side, and the second on the other side.
 
 
