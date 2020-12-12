@@ -6,11 +6,13 @@ First, as it is expected modders work under *staging_area* folder, you need to f
 * textures: there are the tipographies available.
 
 # ⚠️ **IMPORTANT:** ⚠️ 
-#### The script **KAMINARI NUMBERS** is intended to be referenced to the available on Steam Workshop (id: 2312549569)
+#### The script **KAMINARI NUMBERS** is intended to be referenced to the available on Steam Workshop (id: [2312549569](https://steamcommunity.com/sharedfiles/filedetails/?id=2312549569))
 
-Keep in mind later **these files will be need to be deleted** prior publishing them on workshop. They are easily identified under "kaminari_numbers" subfolders on each category.
+Keep in mind later **the files and folders copied before will be need to be deleted** prior publishing them on workshop. They are easily identified under "kaminari_numbers" subfolders on each category.
 
 If you don't delete these files, then any update of **KAMINARI NUBMERS** will take no effect on your model and any bug fixed or script improve will not be available on your model 
+
+Also, in some folders the script may written hundreds of files that don't have to be published to Steam Workshop since these files are generated on-the-fly by the script.
 
 # ⚠️ **IMPORTANT** ⚠️ 
 ### ¡WHEN USING ModelEditor, DO NOT SAVE THE MODEL!
