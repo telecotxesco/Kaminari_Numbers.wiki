@@ -92,7 +92,7 @@ In this case we want to create a bunch of numbers from a defined pattern. Becaus
 We can achieve this with the following code:
 
 ```lua
-local myList = kaminari_numbers.buildListOfNumbers( 1, 35, true, 3, "1", "" )
+local myList = kaminari_numbers.generaterandomcharacters( 1, 35, true, 3, "1", "" )
 
 platesLeft = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetica", 10.0, 2.20, -1.00, 2.05, 180, 0, 0 ),
 platesRight = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetica", 10.0, 2.20, -1.00, 2.05, 180, 0, 0 ),
@@ -100,7 +100,7 @@ platesRight = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helveti
 
 Note we only changed how `myList` is defined. The rest is all the same.
 
-Please refer to [[buildlistofnumbers()|Functions#buildlistofnumbers]] definition on how to use this function.
+Please refer to [[generaterandomcharacters()|Functions#generaterandomcharacters]] definition on how to use this function.
 
 
 
