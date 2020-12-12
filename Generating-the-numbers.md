@@ -153,6 +153,6 @@ The RotX, RotY and RotZ allows you to specify not only rotation but inclination 
 ## Sharp (angular) surface
 On surfaces where are not totally flat, but like a triangle (i.e. the front of a locomotive), you may need to split the plates in two, the first on one side, and the second on the other side. On the next picture you can see how a) and b) are placed with different angle.
 
-![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/angular.jpg)
+![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/angle.jpg)
 
 
