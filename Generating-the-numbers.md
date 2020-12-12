@@ -6,7 +6,7 @@ There are multiple ways to generate the numbers:
 Before continue, we should have the model start like:
 
 ```lua
-ocal kaminari_numbers 
+local kaminari_numbers 
 
 -- Function to check if a module available
 function isModuleAvailable(name)
