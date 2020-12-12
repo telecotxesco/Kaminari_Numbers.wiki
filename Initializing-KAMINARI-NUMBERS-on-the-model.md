@@ -63,6 +63,7 @@ Here we first check the existence of the **KAMINARI NUMBERS** module, and if it 
 
 **NOTE:** Before continuing, try loading the model on the ModelEditor before proceding, in order to get sure the *KAMINARI NUMBERS* are loaded properly. You can look at the command line windows that is open when loading the model on *ModelEditor* to see if there is any error.
 
+### Defining the mesh on LOD nodes
 Then, scroll down under the model until you find the first "lod" children, something like:
 
 ```lua
