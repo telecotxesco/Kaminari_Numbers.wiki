@@ -33,7 +33,7 @@ function data()
         -- LOAD THE MOUDLE
         kaminari_numbers = require "kaminari_numbers"
         
-        --[...]
+        -- HERE WE WILL GENERATE THE NUMBERS
         
     else
         print("Warning: kaminari_numbers is not available/found. Please subscribe it on Steam Workshop, activate and make sure it is loaded before all the rest of mods.")
