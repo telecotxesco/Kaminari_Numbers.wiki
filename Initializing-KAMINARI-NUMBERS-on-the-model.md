@@ -24,6 +24,7 @@ end
 
 This defines a function called `isModuleAvailable(name)` that will help us to check if **KAMINARI NUMBERS** is available and thus we can proceed with the load without halting an error.
 
+### Adapting data() function
 After that, we can edit the function `data()`, which usualy looks like:
 
 ```lua
