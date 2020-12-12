@@ -25,8 +25,6 @@ end
 function data()
     local platesLeft  = {} -- Here we will place the identification numbers who will be shown on left side
     local platesRight = {} -- Here we will place the identification numbers who will be shown on right side
-    local platesFront = {} -- Here we will place the identification numbers who will be shown on front 
-    local platesBack  = {} -- Here we will place the identification numbers who will be shown on back 
 
     -- If "kaminari_numbers" module is available, then we proceed loading the module. This way we prevent breaking any previous save game.
     if isModuleAvailable( "kaminari_numbers" ) then
