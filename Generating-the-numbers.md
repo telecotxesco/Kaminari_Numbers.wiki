@@ -145,12 +145,14 @@ On `getChildrenColorNumber()` or `getChildrenRGBNumber()` you need to place the 
 * Almost on the surface, but few centimeters over it.
 * Not too much far away the surface, otherwise the rest of the numbers will not hide
 
+![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/hidden.jpg)
+
 ## Inclination
 The RotX, RotY and RotZ allows you to specify not only rotation but inclination of the number (i.e. inclined surface)
 
 ## Sharp (angular) surface
-On surfaces where are not totally flat, but like a triangle (i.e. the front of a locomotive), you may need to split the plates in two, the first on one side, and the second on the other side.
+On surfaces where are not totally flat, but like a triangle (i.e. the front of a locomotive), you may need to split the plates in two, the first on one side, and the second on the other side. On the next picture you can see how a) and b) are placed with different angle.
 
-
+![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/angular.jpg)
 
 
