@@ -4,6 +4,7 @@
   * [[Previous preparations|Previous-preparations]] 👀 ❗ 
   * [[Initializing KAMINARI NUMBERS on the model|Initializing-KAMINARI-NUMBERS-on-the-model]]
   * [[Generating the numbers|Generating-the-numbers]]
+  * [[Positioning the numbers|Generating-the-numbers#Positioning-the-numbers]]
 * [[Functions|Functions]]
   * [[buildlistofnumbers()|Functions#buildlistofnumbers]]
   * [[generaterandomcharacters()|Functions#generaterandomcharacters]]
