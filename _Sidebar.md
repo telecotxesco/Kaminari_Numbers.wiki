@@ -3,7 +3,7 @@
 * [[How to use it|how-to-use-it]]
   * [[Previous preparations|Previous-preparations]] 👀 ❗ 
   * [[Initializing KAMINARI NUMBERS on the model|Initializing-KAMINARI-NUMBERS-on-the-model]]
-  * [[Generating the numbers|IGenerating-the-numbers]]
+  * [[Generating the numbers|Generating-the-numbers]]
 * [[Functions|Functions]]
   * [[buildlistofnumbers()|Functions#buildlistofnumbers]]
   * [[generaterandomcharacters()|Functions#generaterandomcharacters]]
