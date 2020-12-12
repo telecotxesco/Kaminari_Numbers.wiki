@@ -5,6 +5,48 @@ There are multiple ways to generate the numbers:
 
 Before continue, we should have the model start like:
 
+```lua
+ocal kaminari_numbers 
+
+-- Function to check if a module available
+function isModuleAvailable(name)
+    if package.loaded[name] then return true end
+    for _, searcher in ipairs(package.searchers or package.loaders) do
+      local loader = searcher(name)
+      if type(loader) == 'function' then
+        package.preload[name] = loader
+        return true
+      end
+    end
+    return false
+end
+
+-- Main model's data() function 
+function data()
+    local platesLeft  = {} -- Here we will place the identification numbers who will be shown on left side
+    local platesRight = {} -- Here we will place the identification numbers who will be shown on right side
+    local platesFront = {} -- Here we will place the identification numbers who will be shown on front 
+    local platesBack  = {} -- Here we will place the identification numbers who will be shown on back 
+
+    -- If "kaminari_numbers" module is available, then we proceed loading the module. This way we prevent breaking any previous save game.
+    if isModuleAvailable( "kaminari_numbers" ) then
+        -- LOAD THE MOUDLE
+        kaminari_numbers = require "kaminari_numbers"
+        
+
+        
+    else
+        print("Warning: kaminari_numbers is not available/found. Please subscribe it on Steam Workshop, activate and make sure it is loaded before all the rest of mods.")
+    end
+    
+-- HERE BEGINS THE USUAL RETURN DATA OF THE MODEL
+return {
+    boundingInfo = {
+        bbMax = { 6.7790122032166, 1.5564205646515, 4.2407073974609, },
+        bbMin = { -7.0255718231201, -1.5564205646515, -0.036832869052887, },
+    },
+```
+
 ## Simple static number
 To add a number, simply call the following function:
 
