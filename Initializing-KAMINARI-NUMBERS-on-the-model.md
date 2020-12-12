@@ -1,18 +1,32 @@
 ### Retrocompatibility and avoiding model update breaking previous saved games
 If you are planning to upgrade an already existing model, keep in mind that **KAMINARI NUMBERS** is an external script mod. There is a chance the player did't subsribed previously to **KAMINARI NUMBERS**, or if he/she is subscribed it's very probable the save game doesn't have the **KAMINARI NUMBERS** mod active (or it is loaded after the rest of the mods).
 
-In this situation, if you upgrade your model then you will cause all the saved games of all users to crash, and we want to avoid it.
+In this situation, if you upgrade your model then you will cause all the saved games of all users to crash, and we want to avoid it. The way to do is not loading the **KAMINARI NUMBERS** mod directly, but checking previously it is available. This can be easily done by following the next steps.
 
-The first thing to do is to initialize the script. This can be easily done by adding this line on top of the MDL file
+The first thing to do is to open the MDL file and on top of it add the following code:
 
 ```lua
-local kaminari_numbers = require "kaminari_numbers"
+local kaminari_numbers 
+
+-- Function to check if a module available
+function isModuleAvailable(name)
+	if package.loaded[name] then return true end
+	for _, searcher in ipairs(package.searchers or package.loaders) do
+	  local loader = searcher(name)
+	  if type(loader) == 'function' then
+		package.preload[name] = loader
+		return true
+	  end
+	end
+	return false
+end
 ```
 
-After that, you will have something like:
+This defines a function called `isModuleAvailable(name)` that will help us to check if **KAMINARI NUMBERS** is available and thus we can proceed with the load without halting an error.
+
+After that, we can edit the function `data()`, which usualy looks like:
 
 ```lua
-local kaminari_numbers = require "kaminari_numbers"
 function data()
 	return {
 		boundingInfo = {
@@ -26,23 +40,32 @@ function data()
 end
 ```
 
-**NOTE:** Before continuing, try loading the model on the ModelEditor before proceding, in order to get sure the *KAMINARI NUMBERS* are loaded properly.
-
 Between the `function data()` line and the `return {` line you need to add the following lines:
 
 ```lua
-  local function generateNumbers()
-		return { 
-			children = {
-				-- Call Kaminari_Numbers functions here:
-			}
-		}
-	end
+    local platesLeft  = {} -- Here we will place the identification numbers who will be shown on left side
+    local platesRight = {} -- Here we will place the identification numbers who will be shown on right side
 
-	local numberPlates = generateNumbers()
+    -- If "kaminari_numbers" module is available, then we proceed loading the module. This way we prevent breaking any previous save game.
+    if isModuleAvailable( "kaminari_numbers" ) then
+        -- LOAD THE MOUDLE
+        kaminari_numbers = require "kaminari_numbers"
+        
+        --[...]
+
+    else
+        print("Warning: kaminari_numbers is not available/found. Please subscribe it on Steam Workshop, activate and make sure it is loaded before all the rest of mods.")
+    end
 ```
 
+Here we first check the existence of the **KAMINARI NUMBERS** module, and if it is true, then we proceed with the `require = "kaminari_numbers"` sencence. Otherwise we print a warnin message, and proceed with the model (but no error is halted).
+
+**NOTE:** Before continuing, try loading the model on the ModelEditor before proceding, in order to get sure the *KAMINARI NUMBERS* are loaded properly. You can look at the command line windows that is open when loading the model on *ModelEditor* to see if there is any error.
+
+
+
 In this local function *generateNumbers* we will generate dinamically the meshes needed for the number and letters of the model, which function is called and stored on a local variable we call *numberPlates* (you can name as your convenience).
+
 
 The first lines of the mod now become:
 
