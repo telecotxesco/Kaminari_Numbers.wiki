@@ -83,6 +83,6 @@ platesRight = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helveti
 
 Note we only changed how `myList` is defined. The rest is all the same.
 
-Please refer to [buildListOfNumbers()]() definition on how to use this function.
+Please refer to [[buildlistofnumbers()|Functions#buildlistofnumbers]] definition on how to use this function.
 
 
