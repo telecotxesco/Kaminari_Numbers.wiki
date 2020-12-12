@@ -10,15 +10,15 @@ local kaminari_numbers
 
 -- Function to check if a module available
 function isModuleAvailable(name)
-	if package.loaded[name] then return true end
-	for _, searcher in ipairs(package.searchers or package.loaders) do
-	  local loader = searcher(name)
-	  if type(loader) == 'function' then
-		package.preload[name] = loader
-		return true
-	  end
+    if package.loaded[name] then return true end 
+    for _, searcher in ipairs(package.searchers or package.loaders) do
+        local loader = searcher(name)
+	if type(loader) == 'function' then
+	    package.preload[name] = loader
+	    return true
 	end
-	return false
+    end
+    return false
 end
 ```
 
@@ -28,15 +28,15 @@ After that, we can edit the function `data()`, which usualy looks like:
 
 ```lua
 function data()
-	return {
-		boundingInfo = {
-			bbMax = { 10.068499565125, 1.4601999521255, 5.6757001876831, },
-			bbMin = { -10.068499565125, -1.4601999521255, 0.18279999494553, },
-		},
-		
-		-- Rest of the model data [...]
+    return {
+        boundingInfo = {
+            bbMax = { 10.068499565125, 1.4601999521255, 5.6757001876831, },
+            bbMin = { -10.068499565125, -1.4601999521255, 0.18279999494553, },
+        },
 	
-	}
+        -- Rest of the model data [...]
+
+    }
 end
 ```
 
@@ -61,8 +61,6 @@ Between the `function data()` line and the `return {` line you need to add the f
 Here we first check the existence of the **KAMINARI NUMBERS** module, and if it is true, then we proceed with the `require = "kaminari_numbers"` sencence. Otherwise we print a warnin message, and proceed with the model (but no error is halted).
 
 **NOTE:** Before continuing, try loading the model on the ModelEditor before proceding, in order to get sure the *KAMINARI NUMBERS* are loaded properly. You can look at the command line windows that is open when loading the model on *ModelEditor* to see if there is any error.
-
-
 
 In this local function *generateNumbers* we will generate dinamically the meshes needed for the number and letters of the model, which function is called and stored on a local variable we call *numberPlates* (you can name as your convenience).
 
