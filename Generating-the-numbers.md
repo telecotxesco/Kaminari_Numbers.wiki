@@ -50,34 +50,23 @@ return {
 end
 ```
 
-## Simple static number
-To add a number, simply call the following function:
+## ⚠️ IMPORTANT ⚠️ AVOID GENERATING TOO MUCH DIFFERENT NUMBERS
+### Each digit adds 2 polygons to the model, and because of each identification number may have numerous digits, and a group of generated identification numbers may have 
+
+** NOTE ** From now we will insert the code after the `-- HERE WE WILL GENERATE THE NUMBERS` line.
+
+## Defining the numbers manually
+To add a number from a manual list, simply call the following function:
 
 ```lua
-kaminari_numbers.getChildrenColorNumber( {"V 100-1035","V 100-1023"} , "white", "Helvetica", 10.0, 2.20, -1.00, 2.05, 180, 0, 0 ),
+local myList = {"V 100-1035","V 100-1023"}
 
-
-In this local function *generateNumbers* we will generate dinamically the meshes needed for the number and letters of the model, which function is called and stored on a local variable we call *numberPlates* (you can name as your convenience).
-
-
-The first lines of the mod now become:
-
-```lua
-local kaminari_numbers = require "kaminari_numbers"
-function data()
-	local function generateNumbers()
-		return { 
-			children = {
-				-- Call Kaminari_Numbers functions here:
-			}
-		}
-	end
-
-	local numberPlates = generateNumbers()
-	
-	return {
-		-- REST OF THE MODEL [...]
+platesLeft = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetica", 10.0, 2.20, -1.00, 2.05, 180, 0, 0 ),
+platesRight = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetica", 10.0, 2.20, -1.00, 2.05, 180, 0, 0 ),
 ```
 
+This will print and cycle throug "V 100-1035" and "V 100-1023". You can add as many you want.
+
+## Sequence from starting number to ending number
 
 
