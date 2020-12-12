@@ -124,6 +124,6 @@ lods = {
 },
 ```
 
-**NOTE:** The model may have many LOD defined (level of details), each one with visibleFrom and visibleTo distances. Consider referencing the local variable *numberPlates* only if the distance is close enough to be shown or not.
+#### 💡 **NOTE:** The model may have many LOD defined (level of details), each one with visibleFrom and visibleTo distances. Consider referencing the local variable *numberPlates* only if the distance is close enough to be shown or not.
 ---
 ### Next section 👉 [[Generating the numbers|Generating-the-numbers]]
