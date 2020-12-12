@@ -20,5 +20,6 @@ Also, in some folders the script may written hundreds of files that don't have t
 ### ¡WHEN USING ModelEditor, DO NOT SAVE THE MODEL!
 #### ModelEditor when you press the SAVE button, it **REMOVES** all the LUA code and *flattens* all the model into a static *no-code* model. Saving a model that uses of *KAMINARI NUMBERS* will make the *flatten* model file size **VERY MUCH** and also will loose all the code writed on the model before to generate the lists of numbers.
 #### Consider making backup copies of your model often.
-
+---
+### Next section 👉 [[Initializing KAMINARI NUMBERS on the model|Initializing-KAMINARI-NUMBERS-on-the-model]]
 
