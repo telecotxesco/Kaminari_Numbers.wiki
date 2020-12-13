@@ -18,6 +18,6 @@ Add Childs
 
 ### ☝️ IMPORTANT: This mod can work without the need to be loaded **FIRST**. But in order to acomplish this, the mod must not be called directly with a typical `local mod = require "mod"`. On following section is explained.
 
-**No modification of the mod is recommended unless you know what are you doing. A bad usage of this mod (modification) can lead to unstable working of the game. If you want to extend any feature, please contact me and I will be glad to support.**
+### ⚠️ No modification of the mod is recommended unless you know what are you doing. A bad usage of this mod (modification) can lead to unstable working of the game. If you want to extend any feature, please contact me and I will be glad to support.
 ---
 ### Next section 👉 [[Previous preparations|previous-preparations]]
