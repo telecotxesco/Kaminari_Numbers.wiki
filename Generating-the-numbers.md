@@ -151,6 +151,8 @@ On `getChildrenColorNumber()` or `getChildrenRGBNumber()` you need to place the 
 In the following picture you can see how the numbers are all hidden backwards. Note this can only be seen with *forever* animation playing.
 ![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/hidden.jpg)
 
+You will probably need to do trial and error until you get the correct position. Do a change, save the MDL file, and *ModelEditor* will refresh the change. Press **PLAY** button to see if the backwards labels get behind the locomotive panel.
+
 ## Inclination
 The RotX, RotY and RotZ allows you to specify not only rotation but inclination of the number (i.e. inclined surface)
 
