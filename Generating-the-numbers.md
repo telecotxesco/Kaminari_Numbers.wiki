@@ -148,6 +148,7 @@ On `getChildrenColorNumber()` or `getChildrenRGBNumber()` you need to place the 
 * Almost on the surface, but few centimeters over it.
 * Not too much far away the surface, otherwise the rest of the numbers will not hide
 
+In the following picture you can see how the numbers are all hidden backwards. Note this can only be seen with *forever* animation playing.
 ![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/hidden.jpg)
 
 ## Inclination
