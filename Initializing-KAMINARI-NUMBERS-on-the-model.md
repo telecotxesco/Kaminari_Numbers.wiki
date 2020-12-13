@@ -1,4 +1,4 @@
-### 💯 Retrocompatibility and avoiding model update breaking previous saved games
+## 💯 Retrocompatibility and avoiding model update breaking previous saved games
 If you are planning to upgrade an already existing model, keep in mind that **KAMINARI NUMBERS** is an external script mod. There is a chance the player did't subsribed previously to **KAMINARI NUMBERS**, or if he/she is subscribed it's very probable the save game doesn't have the **KAMINARI NUMBERS** mod active.
 
 In this situation, if you are planning to upgrade your model with **KAMINARI NUMBERS** then you will cause all the saved games of all users to crash, and **we want to avoid it** ❗. The way to do is not loading the **KAMINARI NUMBERS** mod directly, but checking previously it is available. This can be easily done by following the next steps.
