@@ -82,7 +82,7 @@ platesLeft = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetic
 platesRight = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetica", 10.0, 2.20, -1.00, 2.05, 180, 0, 0 ),
 ```
 
-Note we only changed how `myList` is defined. The rest is all the same.
+This will print and cycle from "1001" to"V 1035" but randomly. Note we only changed how `myList` is defined. The rest is all the same.
 
 Please refer to [[buildlistofnumbers()|Functions#buildlistofnumbers]] definition on how to use this function.
 
@@ -105,7 +105,7 @@ platesLeft = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetic
 platesRight = kaminari_numbers.getChildrenColorNumber( myList, "white", "Helvetica", 10.0, 2.20, -1.00, 2.05, 180, 0, 0 ),
 ```
 
-Note we only changed how `myList` is defined, but also defined a dictionary for a pattern. The rest is all the same.
+This will print 15 numbers like "A001", "C208", "B017",... Note we only changed how `myList` is defined, but also defined a dictionary for a pattern. The rest is all the same.
 
 Please refer to [[generaterandomcharacters()|Functions#generaterandomcharacters]] definition on how to use this function.
 
