@@ -52,7 +52,7 @@ end
 ```
 
 ## ⚠️ IMPORTANT ⚠️ AVOID GENERATING TOO MUCH DIFFERENT NUMBERS
-### Each digit adds 2 polygons to the model, and because of each identification number may have numerous digits, and a group of generated identification numbers may have 
+### Each digit adds 2 polygons to the model, and because of each identification number may have numerous digits, and a group of generated identification numbers may have hundreds of polygons, even thousands. Be careful because this may cause user computer slow down!
 
 **NOTE** From now we will insert the code after the `-- HERE WE WILL GENERATE THE NUMBERS` line.
 
