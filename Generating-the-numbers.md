@@ -140,6 +140,9 @@ This is an example how to do this:
     local platesBack  = kaminari_numbers.getChildrenColorNumber( largeNumberPlates , "white", "Helvetica",  4.0, -6.31,  0.38, 1.45,  90, 0, 0 )
 ```
 # Positioning the numbers
+At the first time you open the model on *ModelEditor* you will see a mess with the numbers. This is because all are overlapped. In order to view how it will perform, you need to select **forever** animation and press **PLAY** button, as well the **LOOP** button.
+![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/play.jpg)
+
 On `getChildrenColorNumber()` or `getChildrenRGBNumber()` you need to place the numbers right in the correct place. That is:
 * Pararel to the surface
 * Almost on the surface, but few centimeters over it.
