@@ -163,4 +163,4 @@ On surfaces where are not totally flat, but like a triangle (i.e. the front of a
 
 ![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/angle.jpg)
 
-
+### Next section 👉 [[Functions|Functions]]
