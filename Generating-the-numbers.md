@@ -163,4 +163,6 @@ On surfaces where are not totally flat, but like a triangle (i.e. the front of a
 
 ![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/angle.jpg)
 
+The left one is a unique single list `{"252-"}` with a 5 degree axis rotation clockwhise, and the right one contains the full list of random numbers, but with a -5 degree axis rotation, this is counter-clockwise.
+
 ### Next section 👉 [[Functions|Functions]]
