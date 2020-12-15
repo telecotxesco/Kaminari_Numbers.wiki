@@ -151,7 +151,7 @@ On `getChildrenColorNumber()` or `getChildrenRGBNumber()` you need to place the 
 In the following picture you can see how the numbers are all hidden backwards. Note this can only be seen with *forever* animation playing.
 ![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/hidden.jpg)
 
-You will probably need to do trial and error until you get the correct position. Do a change, save the MDL file, and *ModelEditor* will refresh the change. Press **PLAY** button to see if the backwards labels get behind the locomotive panel. In the next picture there is an example on how the X coordinate has to be correctly found in order to achieve a perfect result:
+You will probably need to do trial and error until you get the correct position. Do a change with the notepad or text editor, save the MDL file, and *ModelEditor* will refresh the change. Press **PLAY** button to see if the backwards labels get behind the locomotive panel. In the next picture there is an example on how the X coordinate has to be correctly found in order to achieve a perfect result:
 
 ![](https://raw.githubusercontent.com/telecotxesco/Kaminari_Numbers/main/img/distances.jpg)
 
