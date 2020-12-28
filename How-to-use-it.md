@@ -1,5 +1,5 @@
 To use this script, it is needed to make **KAMINARI NUMBERS** dependant of the mod you are making. Modders can use and link **KAMINARI NUMBERS** with no need to ask previous permission under this premises:
-* This mod **has to be marked as dependant on the workshop**. To do this you have to be subscribed previously to the [mod on the Steam workshop](https://steamcommunity.com/workshop/managerequireditems/?id=2312549569/) and when publishing your mod, click on *Add required items*.
+* This mod **has to be marked as dependant on the workshop**. To do this you have to be subscribed previously to the [mod on the Steam workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2312549569) and when publishing your mod, click on *Add required items*.
 
 Subscribe
 
