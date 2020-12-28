@@ -113,7 +113,7 @@ color| string |Yes| - |The name of the color. Please refer to the [color table l
 font| string |Yes| - |The name of the font. Please refer to the [font table](https://github.com/telecotxesco/Kaminari_Numbers/wiki/Available-fonts)|"Helvetica" 
 x,y,z| float |Yes| - | the coordinates X,Y,Z to be placed the **first** character of the number| 2.20, -1.0, 2.05
 rotx,roty,rotz| float |Yes| - | the rotation on axis X,Y,Z in degrees to be applied to the whole number| 180.0, 0.0, 0.0
-xcomp| float |No|1.0| defines the compression or expansion rate of the whole label. Numbers greater than 1.0 will enlarge horizontally the numbers, and lower, will compress them. 
+xcomp| float |No|1.0| defines the compression or expansion rate of the whole label. Numbers greater than 1.0 will enlarge horizontally the numbers, and lower, will compress them. | 0.85
 
 ### What it does?
 Generates a Children node ready to be placed on a model file under a LOD subtree, with all the identifier numbers on the list.
@@ -157,7 +157,7 @@ rgb| string |Yes| - |The RGB component of the color, from 0 to 255| 20, 200, 200
 font| string |Yes| - |The name of the font. Please refer to the font table|"Helvetica" 
 x,y,z| float |Yes| - | the coordinates X,Y,Z to be placed the **first** character of the number| 2.20, -1.0, 2.05
 rotx,roty,rotz| float |Yes| - | the rotation on axis X,Y,Z in degrees to be applied to the whole number| 180.0, 0.0, 0.0
-xcomp| float |No|1.0| defines the compression or expansion rate of the whole label. Numbers greater than 1.0 will enlarge horizontally the numbers, and lower, will compress them. 
+xcomp| float |No|1.0| defines the compression or expansion rate of the whole label. Numbers greater than 1.0 will enlarge horizontally the numbers, and lower, will compress them. | 0.85
 
 ### What it does?
 Generates a Children node ready to be placed on a model file under a LOD subtree, with all the identifier numbers on the list.
